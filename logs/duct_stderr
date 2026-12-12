@@ -1,0 +1,163 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-12 18:58:43,989 [    INFO] Validating 78 files
+2026-12-12 18:58:56,017 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:56,292 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:56,353 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:56,370 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:56,551 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:56,846 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:56,891 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:57,029 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:58:59,144 [    INFO] [1/78] sub-760984688/sub-760984688_ses-788822860_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:58:59,638 [    INFO] [2/78] sub-664744816/sub-664744816_ses-689705421_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:00,026 [    INFO] [3/78] sub-664744816/sub-664744816_ses-693163510_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:00,099 [    INFO] [4/78] sub-664744816/sub-664744816_ses-698999602_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:00,211 [    INFO] [5/78] sub-664744816/sub-664744816_ses-690759629_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:00,389 [    INFO] [6/78] sub-760984688/sub-760984688_ses-789848743_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:00,466 [    INFO] [7/78] sub-675861517/sub-675861517_ses-697608599_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:00,480 [    INFO] [8/78] sub-753852001/sub-753852001_ses-772172502_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:05,799 [    INFO] [9/78] sub-753852001/sub-753852001_ses-771658602_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:06,769 [    INFO] [10/78] sub-760940732/sub-760940732_ses-794590232_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:06,852 [    INFO] [11/78] sub-760940732/sub-760940732_ses-798500537_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:08,034 [    INFO] [12/78] sub-753852001/sub-753852001_ses-775065195_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:08,056 [    INFO] [13/78] sub-760696809/sub-760696809_ses-778299488_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:08,265 [    INFO] [14/78] sub-760696809/sub-760696809_ses-777331050_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:08,350 [    INFO] [15/78] sub-760940732/sub-760940732_ses-797356052_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:08,385 [    INFO] [16/78] sub-760940732/sub-760940732_ses-795204547_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:13,187 [    INFO] [17/78] sub-760940732/sub-760940732_ses-803237009_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:14,059 [    INFO] [18/78] sub-760940732/sub-760940732_ses-799645540_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:14,369 [    INFO] [19/78] sub-763832038/sub-763832038_ses-796527576_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:15,365 [    INFO] [20/78] sub-673728456/sub-673728456_ses-698783733_behavior+ophys.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:15,554 [    INFO] [21/78] sub-763832038/sub-763832038_ses-798725363_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:15,573 [    INFO] [22/78] sub-666839638/sub-666839638_ses-692308988_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:15,968 [    INFO] [23/78] sub-763832038/sub-763832038_ses-797559679_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:16,707 [    INFO] [24/78] sub-673728456/sub-673728456_ses-697392152_behavior+ophys.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:21,248 [    INFO] [25/78] sub-699590236/sub-699590236_ses-718830277_behavior+ophys.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:22,154 [    INFO] [26/78] sub-699590236/sub-699590236_ses-720757419_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:22,551 [    INFO] [27/78] sub-699590236/sub-699590236_ses-718204062_behavior+ophys.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:23,868 [    INFO] [28/78] sub-699590236/sub-699590236_ses-719893937_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:24,406 [    INFO] [29/78] sub-760933183/sub-760933183_ses-799095423_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:24,540 [    INFO] [30/78] sub-760933183/sub-760933183_ses-800151868_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:24,554 [    INFO] [31/78] sub-699590236/sub-699590236_ses-718651940_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:24,605 [    INFO] [32/78] sub-760933183/sub-760933183_ses-803063130_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:28,644 [    INFO] [33/78] sub-760933183/sub-760933183_ses-799890062_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:29,534 [    INFO] [34/78] sub-754469470/sub-754469470_ses-778292916_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:30,127 [    INFO] [35/78] sub-754469470/sub-754469470_ses-777309974_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:31,486 [    INFO] [36/78] sub-746926904/sub-746926904_ses-771835340_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:31,562 [    INFO] [37/78] sub-746926904/sub-746926904_ses-770127462_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:31,677 [    INFO] [38/78] sub-746926904/sub-746926904_ses-770687839_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:32,173 [    INFO] [39/78] sub-664605504/sub-664605504_ses-692799916_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:33,260 [    INFO] [40/78] sub-746926904/sub-746926904_ses-769667739_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:36,007 [    INFO] [41/78] sub-664605504/sub-664605504_ses-686708257_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:36,084 [    INFO] [42/78] sub-664605504/sub-664605504_ses-687293842_behavior+ophys.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:37,572 [    INFO] [43/78] sub-664605504/sub-664605504_ses-696130311_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:37,868 [    INFO] [44/78] sub-666788991/sub-666788991_ses-695746063_behavior+ophys.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:39,249 [    INFO] [45/78] sub-763248171/sub-763248171_ses-802548622_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:39,411 [    INFO] [46/78] sub-664605504/sub-664605504_ses-691741646_behavior+ophys.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:40,041 [    INFO] [47/78] sub-666788991/sub-666788991_ses-695169813_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:40,330 [    INFO] [48/78] sub-671540231/sub-671540231_ses-693163207_behavior+ophys.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:43,667 [    INFO] [49/78] sub-759066288/sub-759066288_ses-787347373_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:43,751 [    INFO] [50/78] sub-661968859/sub-661968859_ses-681698752_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:45,107 [    INFO] [51/78] sub-759066288/sub-759066288_ses-779940237_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:45,321 [    INFO] [52/78] sub-759066288/sub-759066288_ses-782420243_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:46,932 [    INFO] [53/78] sub-759066288/sub-759066288_ses-778165960_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:47,041 [    INFO] [54/78] sub-759066288/sub-759066288_ses-786264766_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 18:59:48,005 [    INFO] [55/78] sub-675881553/sub-675881553_ses-700599622_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:48,248 [    INFO] [56/78] sub-675881553/sub-675881553_ses-695633877_behavior+ophys.nwb: 5 issues
+2026-12-12 18:59:50,380 [    INFO] [57/78] sub-772656187/sub-772656187_ses-799787572_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:50,551 [    INFO] [58/78] sub-772656187/sub-772656187_ses-797612122_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:52,846 [    INFO] [59/78] sub-772656187/sub-772656187_ses-798920347_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:53,417 [    INFO] [60/78] sub-765991985/sub-765991985_ses-792316062_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:54,266 [    INFO] [61/78] sub-765991985/sub-765991985_ses-791540398_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:55,036 [    INFO] [62/78] sub-765991985/sub-765991985_ses-793855640_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:55,365 [    INFO] [63/78] sub-769316535/sub-769316535_ses-806835465_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:56,251 [    INFO] [64/78] sub-769316535/sub-769316535_ses-806172153_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:58,385 [    INFO] [65/78] sub-769316535/sub-769316535_ses-805615556_behavior+ophys.nwb: 4 issues
+2026-12-12 18:59:58,502 [    INFO] [66/78] sub-769316535/sub-769316535_ses-804919130_behavior+ophys.nwb: 4 issues
+2026-12-12 19:00:00,839 [    INFO] [67/78] sub-746910369/sub-746910369_ses-768939823_behavior+ophys.nwb: 4 issues
+2026-12-12 19:00:01,447 [    INFO] [68/78] sub-746910369/sub-746910369_ses-768253493_behavior+ophys.nwb: 4 issues
+2026-12-12 19:00:01,523 [    INFO] [69/78] sub-746910369/sub-746910369_ses-769667208_behavior+ophys.nwb: 4 issues
+2026-12-12 19:00:03,233 [    INFO] [70/78] sub-746910369/sub-746910369_ses-766321179_behavior+ophys.nwb: 4 issues
+2026-12-12 19:00:03,487 [    INFO] [71/78] sub-746910369/sub-746910369_ses-767441755_behavior+ophys.nwb: 4 issues
+2026-12-12 19:00:04,192 [    INFO] [72/78] sub-746910369/sub-746910369_ses-766830331_behavior+ophys.nwb: 4 issues
+2026-12-12 19:00:06,017 [    INFO] [73/78] sub-772622312/sub-772622312_ses-798938968_behavior+ophys.nwb: 4 issues
+2026-12-12 19:00:06,379 [    INFO] [74/78] sub-772622312/sub-772622312_ses-799774167_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 19:00:09,042 [    INFO] [75/78] sub-772622312/sub-772622312_ses-797729073_behavior+ophys.nwb: 4 issues
+2026-12-12 19:00:09,172 [    INFO] [76/78] sub-673580710/sub-673580710_ses-694862252_behavior+ophys.nwb: 5 issues
+2026-12-12 19:00:09,234 [    INFO] [77/78] sub-763247322/sub-763247322_ses-790856463_behavior+ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'MotionCorrection': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-12 19:00:10,721 [    INFO] [78/78] sub-673580710/sub-673580710_ses-696247907_behavior+ophys.nwb: 5 issues
+2026-12-12 19:00:11,949 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 418
+By severity:
+  ERROR: 106
+  WARNING: 234
+  INFO: 78
+By validator:
+  nwbinspector: 340
+  dandi: 78
+By standard:
+  N/A: 340
+  DANDI-LAYOUT: 78
+2026-12-12 19:00:11,950 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-18.58.41Z-3889.log
+2026-12-12 19:00:12,702 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-19.00.12Z-22387.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
