@@ -1,0 +1,69 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.0/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Millman, Daniel; de Vries, Saskia (2023) Allen Institute – TF x SF tuning
+  in mouse visual cortex with calcium imaging (Version draft) [Data set]. DANDI archive.
+  https://dandiarchive.org/dandiset/000049/draft
+contributor:
+- affiliation: []
+  identifier: 0000-0002-6255-6085
+  includeInCitation: true
+  name: Millman, Daniel
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation: []
+  email: saskiad@alleninstitute.org
+  identifier: 0000-0002-3704-3499
+  includeInCitation: true
+  name: de Vries, Saskia
+  roleName:
+  - dcite:ContactPerson
+  - dcite:ProjectLeader
+  schemaKey: Person
+dateCreated: '2020-12-10T16:33:45.474000+00:00'
+description: 'A two photon calcium imaging dataset from Allen Institute measuring
+  responses to full-field drifting gratings (approx. 120x90 degrees of visual space)
+  moving in 4 different directions, at 5 spatial frequencies (0.02, 0.04, 0.08, 0.16,
+  0.32 cpd), and 5 temporal frequencies (0.5, 1, 2, 4, 8 Hz). The ratio of TF/SF is
+  speed (deg/sec) and the extent to which visual neurons exhibit speed tuning has
+  been shown to vary across some cortical areas (Andermann et al. 2011).
+
+  Mouse Cre lines expressing GCaMPf were imaged to record responses of pyramidal neurons
+  across cortical layers (Cux2: layer 2/3; Rorb: layer 4; Rbp4: layer 5; Ntsr1: layer
+  6) as well as somatostatin inhibitory interneurons (Sst). All Cre lines were imaged
+  in VISp, and some (Cux2 and Sst) were also imaged in VISl, VISal, VISpm, VISam,
+  and VISrl. All experimental sessions took place on the same data collection pipeline
+  as the Allen Brain Observatory (see de Vries, Lecoq, Buice et al. 2020) and have
+  the same visual stimulus monitor calibration and positioning, two photon imaging
+  systems and image processing pipeline, and running wheel to track locomotion. Data
+  are subject to Allen Institute Terms of Use policy, available at: http://www.alleninstitute.org/legal/terms-use/'
+ethicsApproval: []
+id: DANDI:000049/draft
+identifier: DANDI:000049
+keywords:
+- Mouse
+- 2-photon calcium imaging
+- visual cortex
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000049/versions/draft/assets/
+name: Allen Institute – TF x SF tuning in mouse visual cortex with calcium imaging
+protocol: []
+relatedResource: []
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.0
+studyTarget:
+- To characterize the the speed tuning of different cell types in the mouse visual
+  cortex
+url: https://dandiarchive.org/dandiset/000049/draft
+version: draft
+wasGeneratedBy: []
